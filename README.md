@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**Julian-010/Julian-010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 ¡Hola! Soy Julián Pérez Palencia
 
-Here are some ideas to get you started:
+🎓 Tecnico en **Administración de Sistemas Informáticos en Red (ASIR)** en España.  
+💻 Apasionado por redes, servidores y automatización.  
+🚀 Actualmente desarrollando **[MirrorClip](https://github.com/Julian-010/MirrorClip)**: una app de portapapeles compartido en red, P2P y segura.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tecnologías que uso
+- **Sistemas:** Debian, Ubuntu, TrueNAS, Windows Server  
+- **Redes:** Apache, MySQL, Pacemaker & Corosync, Nginx  
+- **Programación:** Python, Bash, SQL, C
+- **Herramientas:** Thunderbird, Git, GitHub Actions  
+
+---
+
+## 📌 Proyectos Destacados
+- 🔗 [MirrorClip](https://github.com/Julian-010/MirrorClip) – Portapapeles compartido P2P con lista de usuarios permitidos/bloqueados y systray  
+- 🌐 Alta disponibilidad web con Pacemaker + Corosync + Apache + NFS  
+- 📡 Servidor de Minecraft con soporte Bedrock/Java (GeyserMC + Floodgate)
+
+---
+# GitHub Stats
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=Julian-010&locale=es)](https://git.io/streak-stats)
+
+---
+
+⭐ **Si te gusta alguno de mis proyectos, deja una estrella en el repo.**  
+💡 Siempre abierto a aprender y colaborar en proyectos open-source.
+
+
