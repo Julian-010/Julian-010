@@ -4,6 +4,7 @@
 🎓 Tecnico en **Administración de Sistemas Informáticos en Red (ASIR)** en España.  
 💻 Apasionado por redes, servidores y automatización.  
 🚀 Actualmente desarrollando **[MirrorClip](https://github.com/Julian-010/MirrorClip)**: una app de portapapeles compartido en red, P2P y segura.
+🛠️ Actualmente desarrollando también un **CRM propio con Claude Code** para digitalizar procesos internos en mi trabajo.
 
 ---
 
